@@ -1,5 +1,6 @@
 #Code developed on Thur 3rd of December, presumably
 #Taken from the "TEMP" file, which is oddly more complete than the counterpart
+#Also, you will have to download cblindplot; procedure is in an email, but it's the same as for imageRy
 
 # This code will solve colorblindness problems
 

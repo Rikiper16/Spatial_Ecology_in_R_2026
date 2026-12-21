@@ -1,0 +1,117 @@
+\documentclass{beamer}
+\usepackage{graphicx} % Required for inserting images
+
+\usetheme{Frankfurt}
+\usecolortheme{crane}
+% https://mpetroff.net/files/beamer-theme-matrix/
+
+\title{Presentation for Spatial Ecology 2026}
+\author{Duccio Rocchini}
+\date{10th January 2028}
+
+\begin{document}
+
+\maketitle
+
+\AtBeginSection[] % Do nothing for \section*
+{
+\begin{frame}{Where are we in the pres?}
+\tableofcontents[currentsection]
+\end{frame}
+}
+
+\section{Introduction}
+
+\begin{frame}{My first slide}
+    My first slide in a LaTeX presentation.
+\end{frame}
+
+\begin{frame}{My first slide with bold}
+    My first \textbf{slide} in a LaTeX presentation.
+\end{frame}
+
+\begin{frame}{\LaTeX{} logo}
+    My first \textbf{slide} in a \LaTeX{} presentation.
+\end{frame}
+
+\begin{frame}{Itemizing}
+    How to itemize text:
+    \begin{itemize}
+        \item space
+        \item time
+        \item species
+        \item remote sensing
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Itemizing with pause}
+    How to itemize text:
+    \begin{itemize}
+        \item space
+        \item \pause time
+        \item \pause species
+        \item \pause remote sensing
+    \end{itemize}
+\end{frame}
+
+\begin{frame}{Enumerating}
+    How to itemize text:
+    \begin{enumerate}
+        \item space
+        \item time
+        \item species
+        \item remote sensing
+    \end{enumerate}
+\end{frame}
+
+\begin{frame}{Changing fonts}
+    \begin{itemize}
+        \item Normal text
+        \item \scriptsize{This is a small font}
+        \item \huge{This is huge text}
+    \end{itemize}
+\end{frame}
+
+\section{Methods}
+
+\begin{frame}{Formulas}
+    \begin{equation}
+       H = - \sum p \times \log(p)
+    \end{equation}
+\end{frame}
+
+\section{Results}
+
+\begin{frame}{Output}
+    \begin{figure}
+        \centering
+        \includegraphics[width=.5\linewidth]{legend-title-labs-null-1.png}
+    \end{figure}
+\end{frame}
+
+\begin{frame}{Output with a wider figure}
+    \begin{figure}
+        \centering
+        \includegraphics[width=.9\linewidth]{legend-title-labs-null-1.png}
+    \end{figure}
+\end{frame}
+
+\begin{frame}{Output with a wider figure}
+    \begin{figure}
+        \centering
+        \includegraphics[width=.4\linewidth]{legend-title-labs-null-1.png}
+        \includegraphics[width=.4\linewidth]{legend-title-labs-null-1.png}
+    \end{figure}
+\end{frame}
+
+\begin{frame}{Output with a wider figure}
+    \begin{figure}
+        \centering
+        \includegraphics[width=.4\linewidth]{legend-title-labs-null-1.png}
+        \includegraphics[width=.4\linewidth]{legend-title-labs-null-1.png}\\
+        \includegraphics[width=.4\linewidth]{legend-title-labs-null-1.png}
+        \includegraphics[width=.4\linewidth]{legend-title-labs-null-1.png}
+    \end{figure}
+\end{frame}
+
+\end{document}
